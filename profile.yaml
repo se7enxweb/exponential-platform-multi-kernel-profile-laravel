@@ -1,0 +1,34 @@
+# Exponential Platform Multi-Kernel Bridge profile: Laravel 11, 12 and 13. Schema: profile.schema.json (schema 1).
+schema: 1
+name: laravel
+kernel: laravel
+description: Laravel 11, 12 and 13
+upstream:
+  package: laravel/framework
+  releases: https://repo.packagist.org/p2/laravel/framework.json
+versions:
+  '13': supported
+  '12': supported
+  '11': supported
+  '10': removed
+transport:
+  type: fastcgi
+  script: public/index.php
+  php: '8.2'
+identity: assertion
+companion: app/Http/Middleware/VerifyExponentialIdentity.php (in the Laravel bridge)
+cookies: path
+cache_tag_header: auto
+conformance:
+  probes:
+  - name: front page
+    path: /
+    expect:
+      status:
+      - 200
+  - name: health route
+    path: /up
+    expect:
+      status:
+      - 200
+  p95_ms: 500
