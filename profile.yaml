@@ -32,3 +32,7 @@ conformance:
       status:
       - 200
   p95_ms: 500
+last_conformance:
+  date: '2026-12-20'
+  upstream_version: '13'
+  result: pass
