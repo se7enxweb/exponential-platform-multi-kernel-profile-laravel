@@ -2,7 +2,7 @@
 
 ## Unreleased (1.x)
 
-Nothing is released yet. Profile schema 1.
+Profile schema 1.
 
 - Added: Profile for Laravel 11, 12 and 13: version matrix, transport, conformance probes.
 - Added: Schema validation in CI and a weekly check of the current upstream releases against the version matrix.

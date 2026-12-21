@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/exponential-platform-multi-kernel-profile-laravel",
-    "description": "Exponential Platform Multi-Kernel Bridge profile for Laravel 11, 12 and 13: supported versions, transport and conformance probes.",
+    "description": "Versioned Laravel profile for the Exponential Platform Multi-Kernel bundle: supported Laravel versions, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases. Keeps Laravel apps inside Exponential Platform verified.",
     "type": "exponential-mkb-profile",
     "license": "GPL-2.0-or-later",
     "homepage": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-laravel",
@@ -17,11 +17,17 @@
         }
     ],
     "keywords": [
+        "cms",
+        "composer",
+        "conformance",
         "exponential",
-        "platform",
+        "exponential-platform",
+        "laravel",
         "multi-kernel",
+        "php",
+        "platform",
         "profile",
-        "laravel"
+        "symfony"
     ],
     "require": {
         "php": ">=7.4"
